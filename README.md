@@ -23,3 +23,10 @@ The Lean code is written for Lean with Mathlib. To check it, place `CRT.lean` an
 ## Previous repository
 
 Earlier material: https://github.com/shaimaasultan/crt-pairing
+## License
+
+© 2026 Shaimaa Soltan
+
+This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). See the [LICENSE](LICENSE) file for the full license text.
+
+Citation is required: please cite Shaimaa Soltan and this repository when using or redistributing this work, in accordance with the CC BY 4.0 attribution requirements.
